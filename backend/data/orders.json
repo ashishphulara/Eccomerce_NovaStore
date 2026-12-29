@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ORD-MY938V5I",
+    "createdAt": "2026-12-29T19:17:37.590Z",
+    "status": "Confirmed",
+    "customer": {
+      "name": "ashish phulara",
+      "email": "phularaashish12345@gmail.com",
+      "address": "haldwani\nblock office"
+    },
+    "items": [
+      {
+        "productId": "prod-3",
+        "name": "Organic Cotton Crewneck Tee",
+        "price": 32,
+        "quantity": 1,
+        "lineTotal": 32
+      },
+      {
+        "productId": "prod-8",
+        "name": "Insulated Stainless Water Bottle",
+        "price": 34.99,
+        "quantity": 2,
+        "lineTotal": 69.98
+      }
+    ],
+    "subtotal": 101.98,
+    "shipping": 0,
+    "total": 101.98
+  }
+]

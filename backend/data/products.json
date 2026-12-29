@@ -1,0 +1,90 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Wireless Noise-Canceling Headphones",
+    "category": "Electronics",
+    "price": 149.99,
+    "rating": 4.8,
+    "stock": 25,
+    "badge": "Best Seller",
+    "color": "#3b82f6",
+    "description": "Over-ear wireless headphones with active noise cancellation, 30-hour battery life, and fast USB-C charging."
+  },
+  {
+    "id": "prod-2",
+    "name": "Minimalist Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 119,
+    "rating": 4.7,
+    "stock": 18,
+    "badge": "New",
+    "color": "#6366f1",
+    "description": "Compact 75% mechanical keyboard with hot-swappable tactile switches, aluminum frame, and PBT keycaps."
+  },
+  {
+    "id": "prod-3",
+    "name": "Organic Cotton Crewneck Tee",
+    "category": "Apparel",
+    "price": 32,
+    "rating": 4.6,
+    "stock": 59,
+    "badge": null,
+    "color": "#10b981",
+    "description": "Soft, breathable 100% organic combed cotton t-shirt with a relaxed everyday fit."
+  },
+  {
+    "id": "prod-4",
+    "name": "All-Weather Commuter Backpack",
+    "category": "Accessories",
+    "price": 89.5,
+    "rating": 4.9,
+    "stock": 15,
+    "badge": "Top Rated",
+    "color": "#0ea5e9",
+    "description": "Water-resistant 22L daypack with a padded 16-inch laptop sleeve, hidden passport pocket, and ergonomic straps."
+  },
+  {
+    "id": "prod-5",
+    "name": "Ceramic Pour-Over Coffee Set",
+    "category": "Home & Living",
+    "price": 54,
+    "rating": 4.8,
+    "stock": 20,
+    "badge": null,
+    "color": "#f59e0b",
+    "description": "Hand-glazed stoneware dripper and carafe engineered for clean, balanced morning brews."
+  },
+  {
+    "id": "prod-6",
+    "name": "Smart LED Desk Lamp",
+    "category": "Home & Living",
+    "price": 68,
+    "rating": 4.5,
+    "stock": 30,
+    "badge": null,
+    "color": "#eab308",
+    "description": "Dimmable architectural desk lamp with adjustable color temperature from warm 2700K to crisp 6500K."
+  },
+  {
+    "id": "prod-7",
+    "name": "Merino Wool Everyday Beanie",
+    "category": "Apparel",
+    "price": 28,
+    "rating": 4.7,
+    "stock": 45,
+    "badge": null,
+    "color": "#ec4899",
+    "description": "Lightweight, itch-free 100% merino wool rib-knit beanie that regulates warmth in cool weather."
+  },
+  {
+    "id": "prod-8",
+    "name": "Insulated Stainless Water Bottle",
+    "category": "Accessories",
+    "price": 34.99,
+    "rating": 4.9,
+    "stock": 48,
+    "badge": "Eco Pick",
+    "color": "#14b8a6",
+    "description": "Double-wall vacuum-insulated 750ml bottle that keeps drinks cold for 24 hours or hot for 12 hours."
+  }
+]
